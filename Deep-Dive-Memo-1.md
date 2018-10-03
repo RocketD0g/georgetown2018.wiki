@@ -7,6 +7,7 @@ Please do the following:
 1. Where you're selecting for your Deep Dive Memo
 2. Why you have selected that place
 3. In brief, what sort of available data have you been able to find (real-time, long-term, health impacts, etc.)? 4. What data have you not yet been able to track down? 
+(4.5) If possible, can you make a graphical representation from recent short-term or long term with properly labelled axes/units, title, etc.?) 
 5. Other questions or issues?
 
 ## Notes: 
