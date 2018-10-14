@@ -8,6 +8,8 @@ Please do the following:
 2. Why you have selected that place  
 3. Other questions or issues?
 
+The summary can be as short as 100 words. The idea is to just get practice using and interacting on GitHub, not re-writing your Deep Dive Memo.
+
 ## Notes: 
 - You may find [this primer](https://guides.github.com/features/mastering-markdown/) on markdown language helpful for formatting your entry (though GitHub now has a more user-friendly interface).
 - Keep in mind this is a publicly-available forum.
