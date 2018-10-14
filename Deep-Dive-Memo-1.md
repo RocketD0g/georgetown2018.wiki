@@ -1,7 +1,7 @@
 ## In this section, we'll share out about progress on our Deep Dive 1 Memos.
 
 Please do the following:
-* Create a page in this wiki, titling it: "Brief Summary on my Deep Dive Memo I: _______", filling in your place of interest.
+* Create a page in this wiki (click the green button titled "New Page", titling it: "Brief Summary on my Deep Dive Memo I: _______", filling in your place of interest.
 * Write up a short summary of the following: 
 
 1. Where you selected for your Deep Dive Memo
