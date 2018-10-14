@@ -6,7 +6,8 @@ Please do the following:
 
 1. Where you selected for your Deep Dive Memo
 2. Why you have selected that place  
-3. Other questions or issues?
+3. If you have an interesting figure from your Deep Dive Memo, share it on here, too.
+4. Other questions or issues?
 
 The summary can be as short as 100 words. The idea is to just get practice using and interacting on GitHub, not re-writing your Deep Dive Memo.
 
