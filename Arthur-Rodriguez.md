@@ -1,0 +1,3 @@
+I have selected Kuwait City, Kuwait for my Deep Dive Memo due to its very recent extreme spike in PM2.5 concentrations, which reached apocalyptic levels on Monday, October 15th. I selected Kuwait City because of the fact I would like to explore the conditions that foster airpocalypses, other than those widely known, such as China and India. I am finding it rather difficult to understand the reason for this spike in Kuwait, but it's this challenge to find a source that motivates my further research of the conditions of Kuwait City that first galvanized such dangerous levels of PM2.5.
+
+ 
